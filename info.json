@@ -1,0 +1,30 @@
+{
+    "prefix": "fmicon-color",
+    "name": "FM Icons Color",
+    "total": 3063,
+    "author": {
+        "name": "Prashant Sharma",
+        "url": "https://github.com/Kakahaja07/fmicon"
+    },
+    "license": {
+        "title": "CC BY 4.0",
+        "spdx": "CC-BY-4.0",
+        "url": "https://github.com/Kakahaja07/fmicon#licence"
+    },
+    "samples": [
+        "user",
+        "mask-3",
+        "compass-glass-light",
+        "user-glass",
+        "mountain-glass",
+        "puzzle"
+    ],
+    "height": 24,
+    "category": "UI Multicolor",
+    "tags": [
+        "Precise Shapes",
+        "Has Padding",
+        "Uses Stroke"
+    ],
+    "palette": true
+}
